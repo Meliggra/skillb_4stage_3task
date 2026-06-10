@@ -1,0 +1,71 @@
+.cards {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 30px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  height: 570px;
+  margin: 0 auto;
+  background-color: #f2f3ee;
+  padding: 0px 40px;
+}
+
+.card__date__number {
+  font-size: 14px;
+  line-height: 18px;
+  color: rgba(29, 37, 45, 0.5);
+  display: block;
+  text-align: left;
+  margin: 0 0 10px 0;
+}
+
+.card__h2 {
+  font-size: 22px;
+  line-height: 26px;
+  letter-spacing: 0.02em;
+  font-weight: 300;
+  margin: 0 0 20px 0;
+}
+
+.card__img-picture-figure {
+  height: 300px;
+  width: 600px;
+  min-width: 600px;
+  margin: 0px -40px 20px -40px;
+}
+
+.card__opisanie {
+  font-size: 16px;
+  line-height: 22px;
+  margin: 0;
+}
+
+.card__inner-content--wrapper-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.card__views--number {
+  font-size: 14px;
+  line-height: 18px;
+  color: rgba(29, 37, 45, 0.5);
+}
+
+.card__ssilka {
+  width: 220px;
+  font-size: 14px;
+  line-height: 18px;
+  padding: 6px 10px;
+  border-radius: 40px;
+  background-color: #d6d2c4;
+  text-align: center;
+}
